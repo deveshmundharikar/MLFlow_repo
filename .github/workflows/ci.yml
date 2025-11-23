@@ -49,7 +49,7 @@ jobs:
       # Step 7: Execute notebook
       - name: Run Jupyter Notebook
         run: |
-          jupyter nbconvert --execute --to notebook --inplace Chat_bot_day1.ipynb
+          jupyter nbconvert --execute --to notebook --inplace Chat_bot_1.ipynb
 
       # Step 7: Upload results as artifact
       - name: Upload results
@@ -57,7 +57,7 @@ jobs:
         with:
           name: notebook-results
           path: |
-            Chatbot_day2.ipynb
+            Chat_bot_1.ipynb
             *.pkl
             *.csv
     
