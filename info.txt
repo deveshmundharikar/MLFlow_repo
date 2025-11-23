@@ -1,0 +1,44 @@
+echo "# MLFlow_repo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/deveshmundharikar/MLFlow_repo.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/deveshmundharikar/MLFlow_repo.git
+git branch -M main
+git push -u origin main
+
+
+
+git clone https://github.com/deveshmundharikar/MLFlow_repo.git
+cd MLFlow_repo
+echo "# MLFlow_repo" >> README.md
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git push -u origin main
+
+
+
+
+
+Install MLFlow & the DagsHub python client
+%pip install -q dagshub 'mlflow>=2,<3'
+
+Use the DagsHub client to setup connection information for MLflow
+
+import dagshub
+dagshub.init(repo_owner='deveshmundharikar', repo_name='MLFlow_repo', mlflow=True)
+
+Use MLflow to log params and metrics
+
+import mlflow
+with mlflow.start_run():
+  # Your training code here...
+  mlflow.log_metric('accuracy', 42)
+  mlflow.log_param('Param name', 'Value')
+
+793b28694f12a6e335ad4b6968abc6c7e758c4cf
+
